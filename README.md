@@ -52,7 +52,7 @@ src/
 
 ## 👥 Dupla
 
-- **Integrante 1**: [Seu Nome Aqui]
-- **Integrante 2**: [Nome da sua Dupla Aqui]
+- **Integrante 1**: Gustavo Lima Goes
+- **Integrante 2**: Julia Carvalho da Costa
 
 *Projeto desenvolvido com foco em boas práticas de programação, indentação e qualidade de código.*
